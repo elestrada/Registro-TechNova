@@ -1,0 +1,19 @@
+{
+  "usuarios": [
+    {
+      "nombre": "kevin perez",
+      "email": "kperez@gmail.com",
+      "usuario": "kevinnp",
+      "contrasena": "kevin23",
+      "id": "0JLkMeBzgB4"
+    },
+    {
+      "nombre": "pedro ortiz",
+      "email": "ortizpedro2@gmail.com",
+      "usuario": "pedro2",
+      "contrasena": "ortizp2",
+      "id": "2aVY9BKDAeI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
